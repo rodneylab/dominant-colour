@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.22.4
+        uses: step-security/harden-runner@v2.23.0
         with:
           egress-policy: audit
           disable-telemetry: true
@@ -18,4 +18,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Check spelling of entire workspace
-        uses: crate-ci/typos@v1.52.2
+        uses: crate-ci/typos@v1.53.0

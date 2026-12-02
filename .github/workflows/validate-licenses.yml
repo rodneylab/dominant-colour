@@ -15,13 +15,13 @@ jobs:
     continue-on-error: ${{ matrix.checks == 'advisories' }}
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.22.4
+        uses: step-security/harden-runner@v2.23.0
         with:
           egress-policy: audit
           disable-telemetry: true
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: EmbarkStudios/cargo-deny-action@v2.1.2
+      - uses: EmbarkStudios/cargo-deny-action@v2.1.5
         with:
           command: check ${{ matrix.checks }}
